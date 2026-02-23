@@ -1,0 +1,13 @@
+# --- C# / Visual Studio Eksikleri ---
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# --- Arduino / PlatformIO Eksikleri ---
+.pio/
+.clang_format
+*.elf
+*.hex

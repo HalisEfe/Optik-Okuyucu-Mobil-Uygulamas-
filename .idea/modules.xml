@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/optik_okuyucu_son.iml" filepath="$PROJECT_DIR$/optik_okuyucu_son.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/optik_okuyucu_son_android.iml" filepath="$PROJECT_DIR$/android/optik_okuyucu_son_android.iml" />
+    </modules>
+  </component>
+</project>

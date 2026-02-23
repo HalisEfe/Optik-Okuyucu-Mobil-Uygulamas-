@@ -1,0 +1,1 @@
+ C:\\optik_okuyucu_son\\.dart_tool\\flutter_build\\7b376579b648d12f50d4b5467fe13e3f\\native_assets.json: 
