@@ -1,16 +1,14 @@
-# optik_okuyucu_son
+# Selam, ben Halis Efe Elden! 👋
 
-A new Flutter project.
+### 🛠️ Teknik Yetkinlikler
+- **Mobil Geliştirme:** Flutter & Dart
+- **Programlama Dilleri:** C#, Java, JavaScript
+- **IoT & Otomasyon:** Arduino Mega, Sensör Entegrasyonları, Otomasyon Prototipleme
+- **Veritabanı:** SQL Server (Veri Modelleme ve Sorgu Optimizasyonu)
 
-## Getting Started
+### 🚀 Öne Çıkan Projelerim
 
-This project is a starting point for a Flutter application.
+* **🔍 [Smart OMR - Optik Okuyucu](https://github.com/HalisEfe/Optik-Okuyucu-Mobil-Uygulamas-):** Flutter ile geliştirilmiş, kamera üzerinden optik form analiz eden yüksek doğruluklu mobil çözüm.
+* **🏭 Endüstriyel Renk Ayırma & Stok Takibi:** Arduino Mega tabanlı, IR sensörler ve servolar ile çalışan akıllı konveyör sistemi.
+* **🐝 Spelling Bee Kelime Oyunu:** C# WinForms ile geliştirilmiş algoritma odaklı dil öğrenme simülasyonu.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
